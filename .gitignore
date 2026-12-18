@@ -1,3 +1,15 @@
 node_modules/
 .next/
-.env*.local
+out/
+build/
+dist/
+.vercel/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+service-account*.json
+firebase-adminsdk*.json
+*.log
+.DS_Store
